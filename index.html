@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cédric Boucard — Support IT & Cybersécurité · Toulouse</title>
-<meta name="description" content="Cédric Boucard, technicien support N1/N2 orienté SOC Analyst à Toulouse. Outils Python à IA 100 % locale, TryHackMe top 5 %, divulgation responsable.">
+<title>Cédric Boucard — Technicien support N1 · Toulouse</title>
+<meta name="description" content="Cédric Boucard, technicien support N1 à Toulouse. Deux ans de support applicatif en production, Linux et Windows, et des projets autour du dépannage.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -102,7 +102,7 @@ h1 .sub em{font-style:normal;color:var(--text)}
 .feed-head b{color:var(--text);font-weight:500}
 .feed-body{height:230px;overflow:hidden;position:relative;font-family:var(--mono);font-size:.76rem}
 .feed-body::after{content:"";position:absolute;left:0;right:0;bottom:0;height:60px;background:linear-gradient(transparent,var(--panel));pointer-events:none}
-.ev{display:grid;grid-template-columns:62px 56px 1fr;gap:10px;padding:8px 16px;border-bottom:1px solid var(--line);animation:slide .45s ease}
+.ev{display:grid;grid-template-columns:62px 60px 1fr;gap:10px;padding:8px 16px;border-bottom:1px solid var(--line);animation:slide .45s ease}
 @keyframes slide{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
 .ev time{color:var(--dim)}
 .ev .msg{color:var(--muted);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -153,7 +153,7 @@ code{font-family:var(--mono);font-size:.85em;background:var(--panel2);border:1px
 .repo li strong{color:var(--text);font-weight:600}
 .shot{background:#070b11;border:1px solid #1c2635;border-radius:10px;padding:12px 14px;font-family:var(--mono);font-size:.74rem;color:#b8c4d4;white-space:pre;overflow-x:auto;line-height:1.6}
 .shot .g{color:#2fd18b}.shot .r{color:#ff4d5e}.shot .y{color:#f5c542}.shot .b{color:#3da5ff}.shot .p{color:#c79bff}.shot .d{color:#56657b}.shot .o{color:#ff8a3d}
-.demo{border:1px solid #1c2635;border-radius:10px;overflow:hidden;background:#070b11}
+.demo{margin:0;border:1px solid #1c2635;border-radius:10px;overflow:hidden;background:#070b11}
 .demo video{display:block;width:100%;height:auto;aspect-ratio:1280/958;background:#2c0f22}
 .demo figcaption{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:8px 12px;font-family:var(--mono);font-size:.7rem;color:#8696ad;border-top:1px solid #1c2635}
 .demo .rec{color:#ff4d5e;font-weight:600}
@@ -168,32 +168,10 @@ code{font-family:var(--mono);font-size:.85em;background:var(--panel2);border:1px
 .other h4 span{color:var(--dim);font-weight:400}
 .other p{color:var(--muted);font-size:.88rem}
 .other:hover h4{color:var(--brand)}
-.sev-strip{display:flex;gap:4px;margin-top:4px}
-.sev-strip i{flex:1;height:6px;border-radius:3px}
-
-/* CYBER */
-.cyber{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.badge-row{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:18px}
-.bdg{display:flex;flex-direction:column;gap:6px}
-.bdg .k{font-family:var(--mono);font-size:.7rem;color:var(--dim);text-transform:uppercase;letter-spacing:.08em}
-.bdg h3{font-size:1.15rem;letter-spacing:-.015em}
-.bdg p{color:var(--muted);font-size:.9rem}
-.bdg a{color:var(--brand);text-decoration:none;font-family:var(--mono);font-size:.8rem}
-.cvss{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.78rem}
-.cvss b{background:var(--crit);color:#fff;padding:2px 8px;border-radius:5px}
-.tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px;margin-top:14px}
-.tool{font-family:var(--mono);font-size:.78rem;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel2);display:flex;justify-content:space-between;gap:8px;color:var(--text)}
-.tool span{color:var(--dim);font-size:.68rem}
-.lab{font-family:var(--mono);font-size:.78rem;margin-top:14px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;text-align:center}
-.node{border:1px solid var(--line);border-radius:10px;padding:14px 10px;background:var(--panel2)}
-.node b{display:block;font-size:.85rem}
-.node small{color:var(--dim)}
-.node.atk{border-color:color-mix(in srgb,var(--crit) 45%,var(--line))}
-.node.atk b{color:var(--crit)}
-.node.tgt b{color:var(--low)}
-.arrow{color:var(--dim);font-size:.72rem;line-height:1.3}
-.arrow::before{content:"──────▶";display:block;color:var(--high);letter-spacing:-1px}
-.isolated{margin-top:10px;font-family:var(--mono);font-size:.72rem;color:var(--dim);text-align:center;border:1px dashed var(--line2);border-radius:8px;padding:6px}
+.more{font-size:1.15rem;letter-spacing:-.02em;margin-top:36px}
+.demo img{display:block;width:100%;height:auto}
+.cyber-line{margin-top:18px;color:var(--muted);font-size:.93rem;border:1px dashed var(--line2);border-radius:var(--r);padding:14px 18px}
+.cyber-line a{color:var(--brand)}
 
 /* EXP + SKILLS */
 .two{display:grid;grid-template-columns:.9fr 1.1fr;gap:18px;align-items:start}
@@ -208,17 +186,6 @@ code{font-family:var(--mono);font-size:.85em;background:var(--panel2);border:1px
 .skills th{text-align:left;vertical-align:top;font-family:var(--mono);font-size:.76rem;font-weight:500;color:var(--brand);padding:14px 16px 14px 0;width:34%;white-space:nowrap}
 .skills td{padding:12px 0}
 .skills .tags{gap:5px}
-
-/* GOALS */
-.goals{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.goal{display:flex;flex-direction:column;gap:10px}
-.goal .st{font-family:var(--mono);font-size:.72rem;display:flex;justify-content:space-between;color:var(--dim)}
-.goal h3{font-size:1.08rem;letter-spacing:-.01em}
-.goal p{color:var(--muted);font-size:.88rem}
-.bar{height:6px;border-radius:3px;background:var(--panel2);overflow:hidden;border:1px solid var(--line)}
-.bar i{display:block;height:100%;background:var(--c);width:0;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
-.in .bar i{width:var(--w)}
-.done-line{font-family:var(--mono);font-size:.78rem;color:var(--ok);margin-top:18px;display:flex;gap:18px;flex-wrap:wrap}
 
 /* CONTACT */
 .contact{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:stretch}
@@ -241,7 +208,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 .rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
 .rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.bar i{width:var(--w)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 
 @media (max-width:1060px){
   .links{position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px 14px;display:none}
@@ -251,16 +218,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   .hide-m{display:none}
 }
 @media (max-width:920px){
-  .hero,.two,.contact,.cyber{grid-template-columns:1fr}
+  .hero,.two,.contact{grid-template-columns:1fr}
   .hero{padding-top:48px}
   .kpis{grid-template-columns:1fr 1fr}
-  .repos,.others,.goals,.badge-row{grid-template-columns:1fr}
+  .repos,.others{grid-template-columns:1fr}
 }
 @media (max-width:560px){
   .wrap{padding:0 16px}
   .status .opt{display:none}
   section{padding:56px 0}
-  .ev{grid-template-columns:52px 50px 1fr;gap:8px;padding:8px 12px}
+  .ev{grid-template-columns:56px 56px 1fr;gap:8px;padding:8px 12px}
   .skills th{display:block;width:auto;padding:12px 0 4px}
   .skills td{display:block;padding:0 0 12px}
   .kpi{padding:16px}
@@ -286,22 +253,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <div class="top">
   <div class="status"><div class="wrap">
-    <span><b>●</b> SOC/01 online</span><span class="sep">│</span>
-    <span>analyst: cedric.boucard</span><span class="sep opt">│</span>
-    <span class="opt">loc: Toulouse, FR</span><span class="sep opt">│</span>
-    <span class="opt">llm: llama3.2 @ localhost</span><span class="sep opt">│</span>
-    <span class="opt">cloud deps: 0</span>
+    <span><b>●</b> support/N1 disponible</span><span class="sep">│</span>
+    <span>technicien : cedric.boucard</span><span class="sep opt">│</span>
+    <span class="opt">Toulouse, FR</span><span class="sep opt">│</span>
+    <span class="opt">Linux · Windows · Android</span>
     <span class="clock" id="clock">--:--:--</span>
   </div></div>
   <div class="wrap">
     <nav aria-label="Navigation principale">
       <a class="brand" href="#top"><span class="brand-mark">CB</span><b>Cédric Boucard</b></a>
       <ul class="links" id="links">
-        <li><a href="#projets"><span>01</span> projets</a></li>
-        <li><a href="#cyber"><span>02</span> cyber</a></li>
-        <li><a href="#parcours"><span>03</span> parcours</a></li>
-        <li><a href="#objectifs"><span>04</span> objectifs</a></li>
-        <li><a href="#contact"><span>05</span> contact</a></li>
+        <li><a href="#parcours"><span>01</span> parcours</a></li>
+        <li><a href="#projets"><span>02</span> projets</a></li>
+        <li><a href="#contact"><span>03</span> contact</a></li>
       </ul>
       <div class="acts">
         <button class="ibtn" id="theme" aria-label="Changer de thème"><svg><use href="#sun"/></svg></button>
@@ -317,17 +281,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <!-- HERO -->
   <section class="hero" style="padding-bottom:24px">
     <div>
-      <span class="tagline"><span class="live"></span>Recherche Support N1/N2 ou SOC Analyst · Toulouse</span>
-      <h1>Cédric Boucard<span class="sub"><em>Support IT</em> &amp; <em>cybersécurité</em> — orientation SOC Analyst.</span></h1>
+      <span class="tagline"><span class="live"></span>Recherche un poste de support N1 · Toulouse</span>
+      <h1>Cédric Boucard<span class="sub"><em>Technicien support N1</em> — comprendre, dépanner, expliquer simplement.</span></h1>
       <p class="intro">
-        Deux ans de support applicatif en production, un poste Linux au quotidien et des outils Python qui mêlent
-        supervision système, IA locale et sécurité. J'apprends en construisant, avec un parti pris :
-        <strong>IA 100 % locale</strong> (Ollama + Piper TTS), sans dépendance au cloud.
+        <strong>Deux ans de support applicatif en production</strong>, un poste Linux au quotidien et des projets
+        personnels nés du terrain. Ma méthode : reproduire le problème, trouver la cause, proposer une solution
+        et l'expliquer avec des mots clairs.
       </p>
       <div class="cta">
-        <a class="btn primary" href="#projets">Voir les projets</a>
+        <a class="btn primary" href="#parcours">Voir mon parcours</a>
+        <a class="btn" href="#projets">Projets</a>
         <a class="btn" href="https://github.com/cedricboucard" target="_blank" rel="noopener"><svg><use href="#gh"/></svg>GitHub</a>
-        <a class="btn" href="https://tryhackme.com/p/CedriCode" target="_blank" rel="noopener"><svg><use href="#flag"/></svg>TryHackMe</a>
       </div>
     </div>
 
@@ -335,39 +299,72 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="idcard">
       <div class="photo"><img src="photo.jpg" alt="Portrait de Cédric Boucard" width="640" height="800"><span class="scanline"></span></div>
       <div class="id-info">
-        <div class="id-k">analyst badge · ID CB-31</div>
+        <div class="id-k">badge support</div>
         <b>Cédric Boucard</b>
-        <div class="id-role">Support N1/N2 → SOC Analyst</div>
+        <div class="id-role">Technicien support N1</div>
         <dl>
-          <dt>base</dt><dd>Toulouse, FR</dd>
-          <dt>clearance</dt><dd>N1 · N2 · lab</dd>
-          <dt>status</dt><dd class="ok">● disponible</dd>
+          <dt>ville</dt><dd>Toulouse, FR</dd>
+          <dt>expérience</dt><dd>2 ans · N1/N2</dd>
+          <dt>statut</dt><dd class="ok">● disponible</dd>
         </dl>
       </div>
     </div>
-    <aside class="feed" aria-label="Flux d'événements illustratif">
-      <div class="feed-head"><span><b>event-stream</b> · cedric@soc</span><span id="evCount">0 events</span></div>
+    <aside class="feed" aria-label="File de tickets, exemple illustratif">
+      <div class="feed-head"><span><b>file de tickets</b> · exemple</span><span id="evCount">0 ticket</span></div>
       <div class="feed-body" id="feed"></div>
       <div class="feed-legend">
-        <span><i style="background:var(--crit)"></i>critical</span><span><i style="background:var(--high)"></i>high</span>
-        <span><i style="background:var(--med)"></i>medium</span><span><i style="background:var(--low)"></i>low</span><span><i style="background:var(--ok)"></i>ok</span>
+        <span><i style="background:var(--crit)"></i>urgent</span><span><i style="background:var(--high)"></i>haut</span>
+        <span><i style="background:var(--med)"></i>moyen</span><span><i style="background:var(--low)"></i>bas</span><span><i style="background:var(--ok)"></i>résolu</span>
       </div>
     </aside>
     </div>
   </section>
 
   <div class="kpis rv">
-    <div class="kpi"><div class="k">TryHackMe</div><div class="v ok">Top 5 %</div><div class="d">mondial · CedriCode</div></div>
-    <div class="kpi"><div class="k">Divulgation</div><div class="v crit">CVSS 9.8</div><div class="d">CVE-2026-22778 · vLLM</div></div>
-    <div class="kpi"><div class="k">Support prod</div><div class="v low">2 ans</div><div class="d">N1/N2 · Berger-Levrault</div></div>
-    <div class="kpi"><div class="k">Outils IA</div><div class="v med">4 / 4</div><div class="d">100 % hors-ligne</div></div>
+    <div class="kpi"><div class="k">Support en production</div><div class="v ok">2 ans</div><div class="d">N1/N2 · Berger-Levrault</div></div>
+    <div class="kpi"><div class="k">Formation</div><div class="v low">BTS SNIR</div><div class="d">Informatique et Réseaux</div></div>
+    <div class="kpi"><div class="k">Outils de ticketing</div><div class="v med">3</div><div class="d">GLPI · Jira · Salesforce</div></div>
+    <div class="kpi"><div class="k">Au quotidien</div><div class="v">Linux</div><div class="d">Ubuntu, et Windows en support</div></div>
   </div>
+
+  <!-- PARCOURS + COMPÉTENCES -->
+  <section id="parcours">
+    <div class="sh">
+      <div><div class="idx">01 — parcours &amp; compétences</div><h2>Le terrain d'abord.</h2></div>
+      <p>Le support en production m'a appris la méthode. Mes projets me permettent de la pratiquer tous les jours.</p>
+    </div>
+    <div class="two">
+      <div class="panel job rv">
+        <div class="when">2 ans · support en production</div>
+        <h3>Chargé d'assistance applicative</h3>
+        <div class="org">Berger-Levrault</div>
+        <p>Support utilisateurs N1/N2 sur des logiciels métier : diagnostic, qualification et suivi des incidents, prise en main à distance, escalade vers les équipes techniques.</p>
+        <div class="tags"><span class="tag">Salesforce</span><span class="tag">GLPI</span><span class="tag">Jira</span><span class="tag">Prise en main à distance</span></div>
+        <div class="edu">
+          <div class="when">Formation</div>
+          <h3 style="font-size:1.05rem">BTS SNIR</h3>
+          <p style="margin-bottom:0">Systèmes Numériques, option Informatique et Réseaux.</p>
+        </div>
+      </div>
+      <div class="panel rv" style="padding:8px 24px">
+        <table class="skills">
+          <tr><th>support &amp; méthodes</th><td><div class="tags"><span class="tag">Diagnostic N1/N2</span><span class="tag">ITIL (entonnoir, clôture)</span><span class="tag">Gestion d'utilisateurs</span><span class="tag">Documentation</span></div></td></tr>
+          <tr><th>systèmes &amp; réseau</th><td><div class="tags"><span class="tag">Linux (Ubuntu au quotidien)</span><span class="tag">Windows</span><span class="tag">Modèle OSI</span><span class="tag">Services</span><span class="tag">Permissions</span><span class="tag">SMB</span><span class="tag">DHCP</span></div></td></tr>
+          <tr><th>développement</th><td><div class="tags"><span class="tag">Python (CLI, automatisation, API Docker)</span><span class="tag">SQL</span><span class="tag">Bash</span><span class="tag">HTML/CSS</span><span class="tag">bases React</span></div></td></tr>
+          <tr><th>homelab</th><td><div class="tags"><span class="tag">VirtualBox</span><span class="tag">Docker</span></div></td></tr>
+          <tr><th>ia locale</th><td><div class="tags"><span class="tag">Ollama (Llama 3.2)</span><span class="tag">Piper TTS</span></div></td></tr>
+          <tr><th>itsm</th><td><div class="tags"><span class="tag">GLPI</span><span class="tag">Jira</span><span class="tag">Salesforce</span></div></td></tr>
+        </table>
+      </div>
+    </div>
+    <p class="cyber-line rv">🔐 Passionné de cybersécurité, j'ai pratiqué sur Hack The Box et <a href="https://tryhackme.com/p/CedriCode" target="_blank" rel="noopener">TryHackMe</a>. J'en garde de bons réflexes au quotidien.</p>
+  </section>
 
   <!-- PROJETS -->
   <section id="projets">
     <div class="sh">
-      <div><div class="idx">01 — projets</div><h2>Des outils Python, une IA qui tourne en local.</h2></div>
-      <p>Quatre dépôts publics nés du terrain : former au support, surveiller une infra, rendre la télémétrie lisible, aider à décider.</p>
+      <div><div class="idx">02 — projets</div><h2>Des projets nés du support.</h2></div>
+      <p>S'entraîner aux appels, reconnaître une erreur, surveiller une machine, remettre un poste en état.</p>
     </div>
 
     <div class="repos">
@@ -389,6 +386,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <a class="gh-link" href="https://github.com/cedricboucard/helpdesk-simulator" target="_blank" rel="noopener"><svg><use href="#gh"/></svg>code</a></div>
       </article>
 
+      <article class="panel repo rv" style="--c:#b07cff">
+        <div class="repo-top"><a class="repo-name" href="https://github.com/cedricboucard/shadow-error-hunter" target="_blank" rel="noopener"><span class="repo-emoji">🛰️</span><span>cedricboucard/</span>shadow-error-hunter</a></div>
+        <h3>Un jeu pour réviser les codes erreur, façon support N1</h3>
+        <figure class="demo">
+          <a href="https://cedricboucard.github.io/shadow-error-hunter/" target="_blank" rel="noopener"><img src="demos/shadow-error-hunter.jpg" alt="Mode Ticket : un message utilisateur et quatre codes erreur au choix" width="800" height="537" loading="lazy"></a>
+          <figcaption><span>mode Ticket · 15 s pour trouver le bon code</span><span>jouable dans le navigateur</span></figcaption>
+        </figure>
+        <ul>
+          <li>Un message d'utilisateur arrive : il faut <strong>reconnaître le bon code erreur</strong>, puis lire la fiche de dépannage</li>
+          <li>38 fiches et 99 codes, résumés à partir du centre d'aide public de Shadow PC</li>
+          <li>Projet pédagogique non officiel, sans lien avec Shadow</li>
+        </ul>
+        <div class="repo-foot"><div class="tags"><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span></div>
+          <a class="gh-link" href="https://cedricboucard.github.io/shadow-error-hunter/" target="_blank" rel="noopener"><svg><use href="#ext"/></svg>jouer</a><a class="gh-link" href="https://github.com/cedricboucard/shadow-error-hunter" target="_blank" rel="noopener"><svg><use href="#gh"/></svg>code</a></div>
+      </article>
+
       <article class="panel repo rv" style="--c:var(--ok)">
         <div class="repo-top"><a class="repo-name" href="https://github.com/cedricboucard/sentinelle-watchdog" target="_blank" rel="noopener"><span class="repo-emoji">🛡️</span><span>cedricboucard/</span>sentinelle-watchdog</a></div>
         <h3>Monitoring Linux + Docker avec cause racine par IA</h3>
@@ -401,163 +414,45 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <ul>
           <li>Surveille CPU, RAM, disque et état des conteneurs</li>
           <li>Envoie les logs pertinents à <strong>Ollama (Llama 3.2)</strong> et produit un rapport vocal via <strong>Piper TTS</strong></li>
-          <li>Notification Discord, anti-spam par cooldown, prêt pour systemd, <strong>100 % hors-ligne</strong></li>
+          <li>Analyse par <strong>IA 100 % locale</strong>, alertes Discord avec anti-spam, prêt pour systemd</li>
         </ul>
         <div class="repo-foot"><div class="tags"><span class="tag">Python</span><span class="tag">Docker</span><span class="tag">Ollama</span><span class="tag">Piper TTS</span><span class="tag">systemd</span></div>
           <a class="gh-link" href="https://github.com/cedricboucard/sentinelle-watchdog" target="_blank" rel="noopener"><svg><use href="#gh"/></svg>code</a></div>
       </article>
 
       <article class="panel repo rv" style="--c:var(--high)">
-        <div class="repo-top"><a class="repo-name" href="https://github.com/cedricboucard/pc-agents" target="_blank" rel="noopener"><span class="repo-emoji">🗣️</span><span>cedricboucard/</span>pc-agents</a></div>
-        <h3>Le CPU, le GPU et la RAM prennent la parole</h3>
-        <figure class="demo">
-          <video controls muted preload="none" playsinline poster="demos/pc-agents.jpg" width="1280" height="958">
-            <source src="demos/pc-agents.mp4" type="video/mp4">
-          </video>
-          <figcaption><span class="rec">● démo réelle</span><span>« et si j'ouvre 50 fenêtres ? » · 27 s · sans son</span></figcaption>
-        </figure>
-        <ul>
-          <li>Télémétrie temps réel (charge, température, fréquence) via <code>psutil</code> et <code>pynvml</code></li>
-          <li>Dialogues générés par un LLM local, code couleur ANSI par composant</li>
-          <li>Mode chat interactif pour interroger chaque composant</li>
-        </ul>
-        <div class="repo-foot"><div class="tags"><span class="tag">Python</span><span class="tag">Ollama</span><span class="tag">psutil</span><span class="tag">pynvml</span><span class="tag">MIT</span></div>
-          <a class="gh-link" href="https://github.com/cedricboucard/pc-agents" target="_blank" rel="noopener"><svg><use href="#gh"/></svg>code</a></div>
-      </article>
+        <div class="repo-top"><a class="repo-name" href="https://github.com/cedricboucard/installer-mes-programmes" target="_blank" rel="noopener"><span class="repo-emoji">🐧</span><span>cedricboucard/</span>installer-mes-programmes</a></div>
+        <h3>Remettre un poste Linux en état avec un seul script</h3>
+        <div class="shot"><span class="d"># voir ce qui serait fait, sans rien installer</span>
+<span class="g">$</span> bash installer-mes-programmes.sh --dry-run
 
-      <article class="panel repo rv" style="--c:#b07cff">
-        <div class="repo-top"><a class="repo-name" href="https://github.com/cedricboucard/mindspace" target="_blank" rel="noopener"><span class="repo-emoji">🧠</span><span>cedricboucard/</span>mindspace</a></div>
-        <h3>Un conseil de trois agents IA pour trancher vos dilemmes</h3>
-        <figure class="demo">
-          <video controls muted preload="none" playsinline poster="demos/mindspace.jpg" width="1280" height="958">
-            <source src="demos/mindspace.mp4" type="video/mp4">
-          </video>
-          <figcaption><span class="rec">● démo réelle</span><span>« dois-je quitter mon emploi pour Linux ? » · 35 s · sans son</span></figcaption>
-        </figure>
+<span class="d"># installer, avec une question à chaque étape</span>
+<span class="g">$</span> bash installer-mes-programmes.sh</div>
         <ul>
-          <li><strong>J.A.R.V.I.S.</strong> et <strong>ULTRON</strong> délibèrent en parallèle, puis <strong>VISION</strong> rend un verdict</li>
-          <li><strong>ULTRON</strong> est volontairement provocateur : son rôle est de démolir l'idée pour en révéler les failles</li>
-          <li>Mémoire persistante en JSON, réinjectée comme « jurisprudence »</li>
-          <li>Compatible avec toute API de type OpenAI, Ollama en local par défaut</li>
+          <li>Fonctionne sur <strong>Ubuntu/Debian, Fedora, Arch et openSUSE</strong></li>
+          <li>Paquets natifs, Flatpak, Snap et pilote NVIDIA si une carte est détectée</li>
+          <li>Mode simulation pour vérifier avant d'agir</li>
         </ul>
-        <div class="repo-foot"><div class="tags"><span class="tag">Python</span><span class="tag">asyncio</span><span class="tag">OpenAI SDK</span><span class="tag">Ollama</span><span class="tag">Rich</span></div>
-          <a class="gh-link" href="https://github.com/cedricboucard/mindspace" target="_blank" rel="noopener"><svg><use href="#gh"/></svg>code</a></div>
+        <div class="repo-foot"><div class="tags"><span class="tag">Bash</span><span class="tag">Linux</span><span class="tag">Flatpak</span></div>
+          <a class="gh-link" href="https://github.com/cedricboucard/installer-mes-programmes" target="_blank" rel="noopener"><svg><use href="#gh"/></svg>code</a></div>
       </article>
     </div>
 
+    <h3 class="more">Autres projets</h3>
     <div class="others">
-      <a class="panel other rv" href="https://cedricboucard.github.io/SIEM-Severity-Legend/" target="_blank" rel="noopener">
-        <h4>SIEM Severity Legend <span>démo ↗</span></h4>
-        <p>Référentiel visuel des niveaux de sévérité des incidents SOC.</p>
-        <div class="sev-strip"><i style="background:var(--crit)"></i><i style="background:var(--high)"></i><i style="background:var(--med)"></i><i style="background:var(--low)"></i><i style="background:var(--ok)"></i></div>
+      <a class="panel other rv" href="https://github.com/cedricboucard/pc-agents" target="_blank" rel="noopener">
+        <h4>pc-agents <span>code ↗</span></h4>
+        <p>Le processeur, la carte graphique et la mémoire du PC discutent entre eux, à partir de mesures en temps réel.</p>
       </a>
-      <a class="panel other rv" href="https://github.com/cedricboucard/Console-SOC" target="_blank" rel="noopener">
-        <h4>Console-SOC <span>repo ↗</span></h4>
-        <p>Maquette de dashboard SOC avec investigation d'alerte en modale — 100 % HTML/CSS, sans JavaScript.</p>
+      <a class="panel other rv" href="https://github.com/cedricboucard/mindspace" target="_blank" rel="noopener">
+        <h4>mindspace <span>code ↗</span></h4>
+        <p>Trois agents IA débattent d'un dilemme, puis rendent un verdict.</p>
       </a>
-      <a class="panel other rv" href="https://github.com/cedricboucard/soc-alert-ui" target="_blank" rel="noopener">
-        <h4>soc-alert-ui <span>repo ↗</span></h4>
-        <p>Interface d'alertes SOC, projet perso sur l'UI/UX réalisé pendant le cursus freeCodeCamp.</p>
+      <a class="panel other rv" href="https://github.com/cedricboucard/le_dashupeur" target="_blank" rel="noopener">
+        <h4>le_dashupeur <span>code ↗</span></h4>
+        <p>Agrégateur d'actualités gaming avec résumés par IA, pour préparer une émission YouTube.</p>
       </a>
     </div>
-  </section>
-
-  <!-- CYBER -->
-  <section id="cyber">
-    <div class="sh">
-      <div><div class="idx">02 — cybersécurité</div><h2>Côté attaque pour mieux défendre.</h2></div>
-      <p>Entraînement régulier, signalements responsables et un lab isolé pour exploiter et analyser sans risque.</p>
-    </div>
-
-    <div class="badge-row">
-      <div class="panel bdg rv">
-        <span class="k">Certification · juin 2026</span>
-        <h3>Pre Security (SEC0)</h3>
-        <p>Certificat TryHackMe. Parcours Pre-Security et Cyber Security 101 terminés.</p>
-      </div>
-      <div class="panel bdg rv">
-        <span class="k">Classement</span>
-        <h3>Top 5 % mondial sur TryHackMe</h3>
-        <p>Profil public <code>CedriCode</code>.</p>
-        <a href="https://tryhackme.com/p/CedriCode" target="_blank" rel="noopener">tryhackme.com/p/CedriCode ↗</a>
-      </div>
-      <div class="panel bdg rv">
-        <span class="k">Divulgation responsable</span>
-        <h3>CVE-2026-22778</h3>
-        <p><span class="cvss"><b>9.8</b> critique · vLLM</span></p>
-        <p>Également : signalement d'une injection de prompt sur Gemini.</p>
-      </div>
-    </div>
-
-    <div class="cyber">
-      <div class="panel rv">
-        <h3 style="font-size:1.05rem">Outils pratiqués</h3>
-        <div class="tools">
-          <div class="tool">Nmap<span>recon</span></div><div class="tool">Burp Suite<span>web</span></div>
-          <div class="tool">Dirbuster<span>web</span></div><div class="tool">SQLMap<span>web</span></div>
-          <div class="tool">Hydra<span>auth</span></div><div class="tool">John<span>auth</span></div>
-          <div class="tool">Metasploit<span>exploit</span></div><div class="tool">Wireshark<span>réseau</span></div>
-          <div class="tool">Snort<span>IDS</span></div><div class="tool">Volatility 3<span>forensic</span></div>
-          <div class="tool">FlareVM<span>malware</span></div><div class="tool">REMnux<span>malware</span></div>
-        </div>
-      </div>
-      <div class="panel rv">
-        <h3 style="font-size:1.05rem">Lab de pentest</h3>
-        <p style="color:var(--muted);font-size:.92rem;margin-top:4px">Exploitation et analyse en environnement isolé, sur VirtualBox.</p>
-        <div class="lab">
-          <div class="node atk"><b>Kali Linux</b><small>attaquant</small></div>
-          <div class="arrow">scan<br>exploit</div>
-          <div class="node tgt"><b>Metasploitable2</b><small>cible vulnérable</small></div>
-        </div>
-        <div class="isolated">réseau interne host-only · aucun accès à Internet</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PARCOURS + COMPÉTENCES -->
-  <section id="parcours">
-    <div class="sh">
-      <div><div class="idx">03 — parcours &amp; compétences</div><h2>Le terrain d'abord.</h2></div>
-      <p>Le support en production m'a appris la méthode ; le homelab et les outils m'apprennent la profondeur.</p>
-    </div>
-    <div class="two">
-      <div class="panel job rv">
-        <div class="when">2 ans · support en production</div>
-        <h3>Chargé d'assistance applicative</h3>
-        <div class="org">Berger-Levrault</div>
-        <p>Support utilisateurs N1/N2 sur des logiciels métier : diagnostic, qualification et suivi des incidents, prise en main à distance, escalade vers les équipes techniques.</p>
-        <div class="tags"><span class="tag">Salesforce</span><span class="tag">GLPI</span><span class="tag">Jira</span><span class="tag">Prise en main à distance</span></div>
-        <div class="edu">
-          <div class="when">Formation</div>
-          <h3 style="font-size:1.05rem">BTS SNIR</h3>
-          <p style="margin-bottom:0">Systèmes Numériques, option Informatique et Réseaux.</p>
-        </div>
-      </div>
-      <div class="panel rv" style="padding:8px 24px">
-        <table class="skills">
-          <tr><th>support &amp; méthodes</th><td><div class="tags"><span class="tag">Diagnostic N1/N2</span><span class="tag">ITIL (entonnoir, clôture)</span><span class="tag">Gestion d'utilisateurs</span><span class="tag">Documentation</span></div></td></tr>
-          <tr><th>systèmes &amp; réseau</th><td><div class="tags"><span class="tag">Linux (Ubuntu au quotidien)</span><span class="tag">Windows</span><span class="tag">Modèle OSI</span><span class="tag">Services</span><span class="tag">Permissions</span><span class="tag">SMB</span><span class="tag">DHCP</span></div></td></tr>
-          <tr><th>développement</th><td><div class="tags"><span class="tag">Python (CLI, automatisation, API Docker)</span><span class="tag">SQL</span><span class="tag">Bash</span><span class="tag">HTML/CSS</span><span class="tag">bases React</span></div></td></tr>
-          <tr><th>homelab</th><td><div class="tags"><span class="tag">VirtualBox</span><span class="tag">Docker</span><span class="tag">Labs de pentest</span></div></td></tr>
-          <tr><th>ia locale</th><td><div class="tags"><span class="tag">Ollama (Llama 3.2)</span><span class="tag">Piper TTS</span></div></td></tr>
-          <tr><th>itsm</th><td><div class="tags"><span class="tag">GLPI</span><span class="tag">Jira</span><span class="tag">Salesforce</span></div></td></tr>
-        </table>
-      </div>
-    </div>
-  </section>
-
-  <!-- OBJECTIFS -->
-  <section id="objectifs">
-    <div class="sh">
-      <div><div class="idx">04 — objectifs</div><h2>La suite de la feuille de route.</h2></div>
-      <p>Trois certifications pour consolider les bases Linux et basculer vers l'analyse SOC.</p>
-    </div>
-    <div class="goals">
-      <div class="panel goal rv"><div class="st"><span>[ ] en préparation</span><span>via Coursera</span></div><h3>LFCA</h3><p>Linux Foundation Certified IT Associate.</p><div class="bar"><i style="--c:var(--ok);--w:55%"></i></div></div>
-      <div class="panel goal rv"><div class="st"><span>[ ] prochaine étape</span><span>TryHackMe</span></div><h3>SOC Level 1</h3><p>Parcours analyste SOC : triage d'alertes, SIEM, investigation.</p><div class="bar"><i style="--c:var(--low);--w:20%"></i></div></div>
-      <div class="panel goal rv"><div class="st"><span>[ ] planifié</span><span>CompTIA</span></div><h3>Security+</h3><p>Référence internationale des fondamentaux de la sécurité.</p><div class="bar"><i style="--c:var(--med);--w:8%"></i></div></div>
-    </div>
-    <div class="done-line"><span>[✓] Pre Security (SEC0)</span><span>[✓] Pre-Security</span><span>[✓] Cyber Security 101</span><span>[✓] BTS SNIR</span></div>
   </section>
 
   <!-- CONTACT -->
@@ -565,23 +460,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="contact">
       <div class="panel big rv">
         <div>
-          <div class="idx">05 — contact</div>
-          <h2>Un poste Support N1/N2 ou SOC Analyst à Toulouse ?</h2>
+          <div class="idx">03 — contact</div>
+          <h2>Un poste de support N1 à Toulouse ?</h2>
         </div>
-        <p>Parcourez mes dépôts ou écrivez-moi directement : je réponds rapidement.</p>
-        <div class="cta"><a class="btn primary" href="mailto:cedricboucard03@gmail.com?subject=Opportunit%C3%A9%20%E2%80%94%20Support%20%2F%20SOC"><svg><use href="#mail"/></svg>M'écrire</a></div>
+        <p>Écrivez-moi directement : je réponds rapidement.</p>
+        <div class="cta"><a class="btn primary" href="mailto:cedricboucard03@gmail.com?subject=Opportunit%C3%A9%20%E2%80%94%20Support%20N1"><svg><use href="#mail"/></svg>M'écrire</a></div>
       </div>
       <div class="chan">
         <div class="ch rv"><span class="ic"><svg><use href="#mail"/></svg></span><span><small>e-mail</small><b>cedricboucard03@gmail.com</b></span><button class="copy" id="copyMail" type="button">copier</button></div>
         <a class="ch rv" href="https://github.com/cedricboucard" target="_blank" rel="noopener"><span class="ic"><svg><use href="#gh"/></svg></span><span><small>github</small><b>cedricboucard</b></span><span class="go">↗</span></a>
         <a class="ch rv" href="https://www.linkedin.com/in/c%C3%A9dric-boucard-51404a177/" target="_blank" rel="noopener"><span class="ic"><svg><use href="#in"/></svg></span><span><small>linkedin</small><b>Cédric Boucard</b></span><span class="go">↗</span></a>
-        <a class="ch rv" href="https://tryhackme.com/p/CedriCode" target="_blank" rel="noopener"><span class="ic" style="color:var(--crit)"><svg><use href="#flag"/></svg></span><span><small>tryhackme</small><b>CedriCode · top 5 %</b></span><span class="go">↗</span></a>
       </div>
     </div>
   </section>
 </main>
 
-<footer><div class="wrap"><span>© <span id="y">2026</span> Cédric Boucard · Toulouse</span><span>contenu issu de github.com/cedricboucard · 0 dépendance cloud</span></div></footer>
+<footer><div class="wrap"><span>© <span id="y">2026</span> Cédric Boucard · Toulouse</span><span>github.com/cedricboucard</span></div></footer>
 
 <script>
 (() => {
@@ -605,10 +499,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
   // lien actif + apparition
   const map = new Map($$('#links a').map(a => [a.hash.slice(1), a]));
-  const so = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) { map.forEach(a => a.classList.remove('on')); map.get(e.target.id)?.classList.add('on'); }
-  }), { rootMargin: '-45% 0px -50% 0px' });
-  $$('main section[id]').forEach(s => so.observe(s));
+  const secs = $$('main section[id]');
+  const setNav = () => {
+    const bottom = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
+    const cur = bottom ? secs.at(-1) : secs.filter(x => x.getBoundingClientRect().top <= innerHeight * .45).pop();
+    map.forEach((a, id) => a.classList.toggle('on', id === cur?.id));
+  };
+  addEventListener('scroll', setNav, { passive: true }); addEventListener('resize', setNav); setNav();
   const rv = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); rv.unobserve(e.target); } }), { threshold: .1 });
   $$('.rv').forEach(el => rv.observe(el));
 
@@ -619,21 +516,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     setTimeout(() => e.target.textContent = 'copier', 1800);
   };
 
-  // flux d'événements (illustratif, tiré du parcours)
+  // file de tickets (exemples illustratifs)
   const events = [
-    ['ok',   'OK',   '<b>sentinelle</b> · watchdog démarré · 0 dépendance cloud'],
-    ['low',  'LOW',  '<b>helpdesk-sim</b> · appel entrant : « mon imprimante ne répond plus »'],
-    ['ok',   'OK',   '<b>helpdesk-sim</b> · ticket qualifié → clôturé (ITIL)'],
-    ['med',  'MED',  '<b>sentinelle</b> · RAM à 87 % · analyse LLM en cours'],
-    ['ok',   'OK',   '<b>ollama</b> · llama3.2 · cause racine identifiée'],
-    ['high', 'HIGH', '<b>lab</b> · Kali → Metasploitable2 · vsftpd 2.3.4 détecté'],
-    ['low',  'LOW',  '<b>pc-agents</b> · CPU : « encore une compilation ? »'],
-    ['crit', 'CRIT', '<b>disclosure</b> · CVE-2026-22778 · vLLM · CVSS 9.8'],
-    ['ok',   'OK',   '<b>tryhackme</b> · CedriCode · top 5 % mondial'],
-    ['med',  'MED',  '<b>snort</b> · règle custom déclenchée · scan SYN'],
-    ['ok',   'OK',   '<b>mindspace</b> · VISION a rendu son verdict'],
-    ['low',  'LOW',  '<b>roadmap</b> · LFCA en préparation · Coursera'],
-    ['ok',   'OK',   '<b>status</b> · disponible · Support N1/N2 / SOC · Toulouse'],
+    ['low',  'BAS',    '<b>imprimante</b> · « elle ne répond plus »'],
+    ['ok',   'RÉSOLU', '<b>imprimante</b> · file d\'attente relancée'],
+    ['med',  'MOYEN',  '<b>compte</b> · mot de passe bloqué'],
+    ['ok',   'RÉSOLU', '<b>compte</b> · déverrouillé, utilisateur prévenu'],
+    ['high', 'HAUT',   '<b>réseau</b> · lecteur partagé inaccessible'],
+    ['ok',   'RÉSOLU', '<b>réseau</b> · droits corrigés, accès vérifié'],
+    ['crit', 'URGENT', '<b>logiciel métier</b> · service arrêté'],
+    ['med',  'MOYEN',  '<b>logiciel métier</b> · escalade N2 avec les logs'],
+    ['ok',   'RÉSOLU', '<b>logiciel métier</b> · service rétabli'],
+    ['low',  'BAS',    '<b>documentation</b> · fiche de dépannage ajoutée'],
   ];
   const feed = $('#feed'), cnt = $('#evCount'); let i = 0, n = 0;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -641,7 +535,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     const [c, l, m] = events[i++ % events.length];
     const el = document.createElement('div'); el.className = 'ev';
     el.innerHTML = `<time>${new Date().toLocaleTimeString('fr-FR')}</time><span class="sev s-${c}">${l}</span><span class="msg">${m}</span>`;
-    feed.prepend(el); n++; cnt.textContent = n + ' events';
+    feed.prepend(el); n++; cnt.textContent = n + (n > 1 ? ' tickets' : ' ticket');
     while (feed.children.length > 12) feed.lastChild.remove();
   };
   for (let k = 0; k < 5; k++) push();
